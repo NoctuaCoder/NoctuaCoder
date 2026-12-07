@@ -1,33 +1,16 @@
 # Noctua Editorial palette
 
-This profile uses a calm editorial palette inspired by observatories, printed paper, and quiet systems. The colors are intentionally restrained so the animated widgets remain readable instead of competing with the project descriptions.
+The profile pairs warm yellow with soft violet and cool blue on a midnight-blue background.
 
-## Core colors
-
-| Name | Hex | Role |
+| Color | Hex | Role |
 | --- | --- | --- |
-| Pearl | `#EAE0C8` | Light background, paper-like surfaces, and the lowest contribution level. |
-| Slate Gray | `#708090` | Dark foundation, primary neutral, and structural lines. |
-| Lilac Dust | `#C4B9C9` | Soft panels, borders, and atmospheric accents. |
-| Honey Haze | `#FFEBC9` | Primary highlight, dark-mode text, and orbital light. |
-| Matcha Cream | `#9CA764` | Activity markers, signal points, and secondary emphasis. |
-| Milky Honey | `#F1E8C7` | Supporting light text and low-contrast highlights. |
+| Warm yellow | `#FFE27A` | Typing animation, statistics titles, activity points, and dark-mode snake. |
+| Soft violet | `#C4A5FF` | Portfolio badge, activity line, and streak ring. |
+| Light blue | `#86B8FF` | Statistics icons, streak labels, and contribution cells. |
+| Midnight blue | `#171D38` | Statistics and activity card backgrounds. |
+| Ice blue | `#EAF0FF` | Supporting text on dark backgrounds. |
+| Pale violet | `#F3EEFF` | Empty contribution cells in light mode. |
+| Medium blue | `#5574C4` | Light-mode snake and contribution cells. |
+| Deep violet | `#45367E` | High activity in light mode and empty contribution cells in dark mode. |
 
-## Usage rules
-
-Use Slate Gray and Pearl as the principal surfaces. Use Honey Haze for important text and focal details, but keep it sparse so it retains its luminous character. Use Lilac Dust for secondary structure and Matcha Cream for small signals or activity states. Milky Honey should support, not replace, Honey Haze.
-
-The light presentation favors Pearl as the main field with Slate Gray as the horizon and structural contrast. The dark presentation uses Slate Gray as the base, Lilac Dust as atmosphere, and Honey Haze as the primary light. Both modes should remain quiet, spacious, and legible.
-
-## Accessibility and maintainability
-
-When introducing a new widget, prefer a version that supports both light and dark modes. Keep text away from low-contrast decorative areas, and do not use Matcha Cream or Lilac Dust as the only indicator of meaning. External SVG services should be tested before being added to the README, and generated assets should keep stable filenames so cached profile links do not break.
-
-## Related files
-
-- `README.md` — English profile presentation.
-- `README.pt-BR.md` — Portuguese profile presentation.
-- `conf/github-profile-3d-contrib.json` — 3D contribution calendar colors.
-- `.github/workflows/snake.yml` — Snake animation colors.
-- `assets/noctua_editorial_header_light_wide.png` — Light cover.
-- `assets/noctua_editorial_header_twilight_wide.png` — Dark cover.
+The English and Brazilian Portuguese READMEs use the same widget colors. The contribution palettes are configured in `.github/workflows/snake.yml` and `conf/github-profile-3d-contrib.json`.

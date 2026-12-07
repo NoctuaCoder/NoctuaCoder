@@ -7,7 +7,7 @@
 <h3 align="center">Sistemas Linux · Infraestrutura de IA Local · Interfaces Analógicas</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFEBC9&center=true&vCenter=true&width=750&height=55&lines=Compilando+a+noite...;Convertendo+luz+estelar+em+c%C3%B3digo-fonte...;Linux+%C2%B7+IA+Local+%C2%B7+Autonomia+de+Software;Construindo+ferramentas+silenciosas+para+o+mundo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFE27A&center=true&vCenter=true&width=750&height=55&lines=Compilando+a+noite...;Convertendo+luz+estelar+em+c%C3%B3digo-fonte...;Linux+%C2%B7+IA+Local+%C2%B7+Autonomia+de+Software;Construindo+ferramentas+silenciosas+para+o+mundo" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@ Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto fo
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-9CA764?style=for-the-badge&logo=sparkles&logoColor=FFEBC9" height="45" alt="Portfólio" />
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-C4A5FF?labelColor=171D38&style=for-the-badge&logo=sparkles&logoColor=171D38" height="45" alt="Portfólio" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:38922657+NoctuaCoder@users.noreply.github.com">
@@ -80,14 +80,14 @@ Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto fo
 <h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=NoctuaCoder&theme=city_lights&hide_border=false&border_radius=8" height="155" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=NoctuaCoder&background=171D38&border=C4A5FF&stroke=86B8FF&ring=C4A5FF&fire=FFE27A&currStreakNum=FFE27A&sideNums=EAF0FF&currStreakLabel=C4A5FF&sideLabels=86B8FF&dates=EAF0FF&hide_border=false&border_radius=8" height="155" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=NoctuaCoder&theme=transparent&show_icons=true&hide_border=true&bg_color=1F242C&title_color=FFEBC9&icon_color=9CA764&text_color=F1E8C7&border_color=C4B9C9" width="49%" alt="Estatísticas do GitHub" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NoctuaCoder&layout=compact&theme=transparent&hide_border=true&bg_color=1F242C&title_color=FFEBC9&text_color=F1E8C7&border_color=C4B9C9" width="41%" alt="Linguagens de programação mais usadas" />
+  <img src="https://github-stats-extended.vercel.app/api?username=NoctuaCoder&theme=transparent&show_icons=true&hide_border=true&bg_color=171D38&title_color=FFE27A&icon_color=86B8FF&text_color=EAF0FF&border_color=C4A5FF" width="49%" alt="Estatísticas do GitHub" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NoctuaCoder&layout=compact&theme=transparent&hide_border=true&bg_color=171D38&title_color=FFE27A&text_color=EAF0FF&border_color=C4A5FF" width="41%" alt="Linguagens de programação mais usadas" />
 </div>
 
 ---
@@ -95,7 +95,7 @@ Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto fo
 <h2 align="center">📈 Gráfico de Atividade</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NoctuaCoder&bg_color=1F242C&color=E6EDF3&line=9CA764&point=FFEBC9&area=true&hide_border=true&radius=16" width="100%" alt="Gráfico de Atividade"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NoctuaCoder&bg_color=171D38&color=E6EDF3&line=C4A5FF&point=FFE27A&area=true&hide_border=true&radius=16" width="100%" alt="Gráfico de Atividade"/>
 </p>
 
 ---

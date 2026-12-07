@@ -2,35 +2,35 @@
   {
     "type": "normal",
     "fileName": "day.svg",
-    "backgroundColor": "#EAE0C8",
-    "foregroundColor": "#708090",
-    "strongColor": "#708090",
-    "weakColor": "#9CA764",
-    "radarColor": "#708090",
+    "backgroundColor": "#F3EEFF",
+    "foregroundColor": "#5574C4",
+    "strongColor": "#5574C4",
+    "weakColor": "#86B8FF",
+    "radarColor": "#5574C4",
     "growingAnimation": true,
     "contribColors": [
-      "#EAE0C8",
-      "#C4B9C9",
-      "#9CA764",
-      "#708090",
-      "#52616D"
+      "#F3EEFF",
+      "#C4A5FF",
+      "#86B8FF",
+      "#5574C4",
+      "#45367E"
     ]
   },
   {
     "type": "normal",
     "fileName": "night.svg",
-    "backgroundColor": "#3F4B56",
-    "foregroundColor": "#FFEBC9",
-    "strongColor": "#FFEBC9",
-    "weakColor": "#9CA764",
-    "radarColor": "#C4B9C9",
+    "backgroundColor": "#171D38",
+    "foregroundColor": "#FFE27A",
+    "strongColor": "#FFE27A",
+    "weakColor": "#86B8FF",
+    "radarColor": "#C4A5FF",
     "growingAnimation": true,
     "contribColors": [
-      "#52616D",
-      "#708090",
-      "#9CA764",
-      "#C4B9C9",
-      "#FFEBC9"
+      "#45367E",
+      "#5574C4",
+      "#86B8FF",
+      "#C4A5FF",
+      "#FFE27A"
     ]
   }
 ]
