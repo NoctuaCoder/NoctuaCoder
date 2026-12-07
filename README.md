@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./assets/dither-hands-color.png" alt="Noctua Dithered Hands Header" width="100%">
+  <img src="./assets/noctua-celestial-night.svg" alt="Celestial Night header with the animated Aquarius constellation" width="100%">
 </p>
-
-<h1 align="center"></h1>
 
 <h3 align="center">Linux Systems · Local AI Infrastructure · Analog Interfaces</h3>
 
@@ -22,7 +20,7 @@ Building quiet systems, local AI coding runtimes, and crafted Linux desktop expe
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" src="./assets/dither-astro-color.png" width="270" alt="Dithered Astronaut Illustration"/>
+<img align="right" src="./assets/noctua-bruxinha-lunar.gif" width="270" alt="Animated witch with a laptop and an owl, illustrated by Sam"/>
 
 **Alana (Noctua Lab)** here — crafting open-source software around **Linux desktops, local language models, and analog aesthetic interfaces**.
 
@@ -35,7 +33,7 @@ Building quiet systems, local AI coding runtimes, and crafted Linux desktop expe
 
 ---
 
-<h2 align="center">✦ Selected Projects ✦</h2>
+<h2 align="center">✦ Project Constellation ✦</h2>
 
 | Area | Project | Role in the ecosystem |
 |---|---|---|

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/dither-hands-color.png" alt="Noctua Dithered Hands Header" width="100%">
+  <img src="./assets/noctua-celestial-night.svg" alt="Cabeçalho Celestial Night com a constelação de Aquário animada" width="100%">
 </p>
 
 <h1 align="center">Olá 👋, eu sou Alana (NoctuaCoder)</h1>
@@ -22,7 +22,7 @@ Construindo sistemas silenciosos, runtimes de agentes de IA locais e interfaces 
 
 <h2 align="center">🚀 Sobre Mim</h2>
 
-<img align="right" src="./assets/dither-astro-color.png" width="270" alt="Ilustração do Astronauta Dithered"/>
+<img align="right" src="./assets/noctua-bruxinha-lunar.gif" width="270" alt="Bruxinha animada com notebook e coruja, ilustrada por Sam"/>
 
 Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto focado em **desktops Linux, modelos de linguagem locais e interfaces com estética analógica**.
 
@@ -35,7 +35,7 @@ Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto fo
 
 ---
 
-<h2 align="center">✦ Projetos Selecionados ✦</h2>
+<h2 align="center">✦ Constelação de Projetos ✦</h2>
 
 | Área | Projeto | Papel no ecossistema |
 |---|---|---|
