@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/dither-hands.png" alt="Noctua Dithered Hands Header" width="100%">
+  <img src="./assets/dither-hands-color.png" alt="Noctua Dithered Hands Header" width="100%">
 </p>
 
 <h1 align="center">Olá 👋, eu sou Alana (NoctuaCoder)</h1>
@@ -22,7 +22,7 @@ Construindo sistemas silenciosos, runtimes de agentes de IA locais e interfaces 
 
 <h2 align="center">🚀 Sobre Mim</h2>
 
-<img align="right" src="./assets/dither-astro.png" width="270" alt="Ilustração do Astronauta Dithered"/>
+<img align="right" src="./assets/dither-astro-color.png" width="270" alt="Ilustração do Astronauta Dithered"/>
 
 Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto focado em **desktops Linux, modelos de linguagem locais e interfaces com estética analógica**.
 

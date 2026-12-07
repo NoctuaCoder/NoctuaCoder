@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/dither-hands.png" alt="Noctua Dithered Hands Header" width="100%">
+  <img src="./assets/dither-hands-color.png" alt="Noctua Dithered Hands Header" width="100%">
 </p>
 
 <h1 align="center"></h1>
@@ -22,7 +22,7 @@ Building quiet systems, local AI coding runtimes, and crafted Linux desktop expe
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" src="./assets/dither-astro.png" width="270" alt="Dithered Astronaut Illustration"/>
+<img align="right" src="./assets/dither-astro-color.png" width="270" alt="Dithered Astronaut Illustration"/>
 
 **Alana (Noctua Lab)** here — crafting open-source software around **Linux desktops, local language models, and analog aesthetic interfaces**.
 
