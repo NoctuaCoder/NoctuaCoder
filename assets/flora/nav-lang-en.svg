@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="88" viewBox="0 0 400 88">
+<title>Português (BR)</title>
+<path fill="#f5ebdf" d="M0 0H400V88H0Z"/>
+<rect x="7" y="5" width="386" height="78" rx="10" fill="#c7d9ee" stroke="#511c28" stroke-width="2"/>
+<g fill="none" stroke="#511c28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" transform="translate(25 22) scale(.94)"><circle cx="23" cy="23" r="20"/><ellipse cx="23" cy="23" rx="9" ry="20"/><path d="M4 23H42M7 12H39M7 34H39"/></g>
+<text x="206" y="54" fill="#511c28" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="29" font-weight="bold">Português (BR)</text>
+<path transform="translate(6 0)" fill="#511c28" d="M355 29Q356 42 368 44Q356 46 355 59Q354 46 342 44Q354 42 355 29M369 23Q370 30 376 31Q370 32 369 39Q368 32 362 31Q368 30 369 23"/>
+</svg>

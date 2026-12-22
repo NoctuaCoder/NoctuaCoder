@@ -2,11 +2,7 @@
   <img width="100%" src="./assets/flora/noctua-pt.svg" alt="NoctuaCoder · Interfaces Linux e IA local · Brasil"/>
 </a>
 
-<p align="center">
-  <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html"><b>Portfólio</b></a>　·　
-  <a href="https://github.com/NoctuaCoder?tab=repositories">Repositórios</a>　·　
-  <a href="./README.md">English</a>
-</p>
+<p align="center"><a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html"><img width="33%" src="./assets/flora/nav-portfolio-pt.svg" alt="Portfólio"/></a><a href="https://github.com/NoctuaCoder?tab=repositories"><img width="33%" src="./assets/flora/nav-repos-pt.svg" alt="Repositórios"/></a><a href="./README.md"><img width="33%" src="./assets/flora/nav-lang-pt.svg" alt="English"/></a></p>
 
 <p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/flora/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/flora/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/voidkitty-llm"><img src="./assets/flora/voidkitty.svg" width="33%" alt="voidkitty-llm — Rust / llama.cpp"/></a></p>
 
