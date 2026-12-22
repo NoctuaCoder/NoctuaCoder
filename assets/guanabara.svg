@@ -1,0 +1,251 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+<title id="title">Noctua Lab · Alana — Rio de Janeiro, Brasil</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0e1830"/><stop offset=".54" stop-color="#413e69"/><stop offset=".8" stop-color="#c57579"/><stop offset="1" stop-color="#ffc184"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#0c1728"/><stop offset=".36" stop-color="#0d172e" stop-opacity=".95"/><stop offset=".76" stop-color="#12132e" stop-opacity="0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ffc37c" stop-opacity=".6"/><stop offset="1" stop-color="#ff977a" stop-opacity="0"/></radialGradient>
+ <path id="star" d="M0 -11Q1 -1 8 0Q1 1 0 11Q-1 1 -8 0Q-1 -1 0 -11" fill="#ffdfac"/>
+ <clipPath id="edge"><rect width="1200" height="320" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="320" fill="url(#sky)"/>
+<circle cx="881" cy="126" r="199" fill="url(#halo)"/>
+<g fill="#ffdfb9"><circle cx="459" cy="58" r="1.7000000000000002"/>
+<circle cx="559" cy="99" r="0.7"/>
+<circle cx="867" cy="68" r="0.9"/>
+<circle cx="1084" cy="112" r="0.5"/>
+<circle cx="771" cy="24" r="1.4"/>
+<circle cx="814" cy="25" r="0.7"/>
+<circle cx="942" cy="35" r="1.4"/>
+<circle cx="949" cy="74" r="1.3"/>
+<circle cx="1142" cy="66" r="0.4"/>
+<circle cx="887" cy="124" r="0.5"/>
+<circle cx="489" cy="26" r="1.3"/>
+<circle cx="878" cy="49" r="1.5"/>
+<circle cx="1108" cy="164" r="1.3"/>
+<circle cx="500" cy="26" r="0.9"/>
+<circle cx="1086" cy="147" r="1.1"/>
+<circle cx="753" cy="144" r="0.6000000000000001"/>
+<circle cx="1198" cy="68" r="0.8"/>
+<circle cx="1025" cy="144" r="0.5"/>
+<circle cx="1092" cy="84" r="0.4"/>
+<circle cx="919" cy="0" r="1.7000000000000002"/>
+<circle cx="1090" cy="111" r="0.4"/>
+<circle cx="849" cy="95" r="0.8"/>
+<circle cx="1038" cy="170" r="0.7"/>
+<circle cx="779" cy="89" r="1.3"/>
+<circle cx="565" cy="26" r="1"/>
+<circle cx="700" cy="8" r="1.3"/>
+<circle cx="555" cy="71" r="0.8"/>
+<circle cx="560" cy="89" r="1.4"/>
+<circle cx="941" cy="132" r="0.8"/>
+<circle cx="1153" cy="167" r="0.8"/>
+<circle cx="973" cy="18" r="1.2000000000000002"/>
+<circle cx="1153" cy="86" r="1.6"/>
+<circle cx="902" cy="131" r="1.6"/>
+<circle cx="982" cy="125" r="1"/>
+<circle cx="812" cy="151" r="0.5"/>
+<circle cx="1098" cy="81" r="0.5"/>
+<circle cx="930" cy="76" r="1.1"/>
+<circle cx="972" cy="51" r="0.9"/>
+<circle cx="917" cy="134" r="0.7"/>
+<circle cx="474" cy="100" r="0.8"/>
+<circle cx="460" cy="10" r="0.5"/>
+<circle cx="956" cy="151" r="0.9"/>
+<circle cx="1162" cy="156" r="1.7000000000000002"/>
+<circle cx="813" cy="46" r="1.1"/>
+<circle cx="1170" cy="82" r="1.4"/>
+<circle cx="1047" cy="84" r="1.6"/>
+<circle cx="738" cy="154" r="1"/>
+<circle cx="850" cy="60" r="1.6"/>
+<circle cx="791" cy="83" r="1.3"/>
+<circle cx="933" cy="54" r="0.5"/>
+<circle cx="690" cy="122" r="0.6000000000000001"/>
+<circle cx="897" cy="91" r="1.4"/>
+<circle cx="593" cy="84" r="1.1"/>
+<circle cx="830" cy="30" r="1.4"/>
+<circle cx="1086" cy="120" r="1.7000000000000002"/>
+<circle cx="1017" cy="12" r="1.3"/>
+<circle cx="656" cy="92" r="0.8"/>
+<circle cx="626" cy="7" r="0.8"/>
+<circle cx="714" cy="9" r="0.8"/>
+<circle cx="798" cy="144" r="0.4"/>
+<circle cx="854" cy="158" r="1.3"/>
+<circle cx="1010" cy="86" r="0.5"/>
+<circle cx="774" cy="170" r="0.7"/>
+<circle cx="761" cy="94" r="1.3"/>
+<circle cx="1060" cy="167" r="1.7000000000000002"/>
+<circle cx="647" cy="67" r="1.6"/>
+<circle cx="827" cy="36" r="1.4"/>
+<circle cx="586" cy="98" r="1"/>
+<circle cx="527" cy="93" r="1.4"/>
+<circle cx="1181" cy="70" r="1.3"/>
+<circle cx="482" cy="158" r="1.1"/>
+<circle cx="519" cy="117" r="1.2000000000000002"/>
+<circle cx="772" cy="53" r="1"/>
+<circle cx="925" cy="40" r="0.8"/>
+<circle cx="673" cy="25" r="1.1"/>
+<circle cx="558" cy="5" r="1.1"/>
+<circle cx="892" cy="42" r="1.2000000000000002"/>
+<circle cx="733" cy="162" r="1.2000000000000002"/></g>
+<use xlink:href="#star" x="642" y="46"/><use xlink:href="#star" x="765" y="102"/><use xlink:href="#star" x="1004" y="51"/><use xlink:href="#star" x="1142" y="113"/><use xlink:href="#star" x="534" y="208"/><use xlink:href="#star" x="117" y="34"/>
+<circle cx="881" cy="126" r="76" fill="#ffe0a5"/>
+<circle cx="881" cy="126" r="88" fill="none" stroke="#ffe0a5" opacity=".44"/>
+<path fill="#81516a" d="M429 235L614 181 641 187 718 166 762 195 842 170 896 198 976 161 1050 204 1200 135V261H429Z"/>
+<path fill="#3b365b" d="M450 247L562 194 650 212Q741 208 775 148C795 115 800 98 824 100C855 103 858 159 872 180Q883 206 950 230L1090 193 1200 211V259H450Z"/>
+<path fill="#262944" d="M422 194L616 177 696 221 748 211 836 225Q866 226 907 172C942 132 955 188 975 205L1062 232 1200 163V272H422Z"/>
+<path fill="#151e35" d="M420 254V203L615 214 713 237 827 240 938 224 1072 252Z"/>
+<path fill="#434164" d="M400 249H1200V320H400Z"/>
+<path stroke="#ffbd83" stroke-width="2" d="M969 243h1
+M907 240h4
+M633 241h2
+M864 236h4
+M1017 236h4
+M742 236h1
+M821 236h3
+M936 241h2
+M931 242h2
+M746 237h3
+M687 244h1
+M615 243h4
+M778 238h4
+M979 245h2
+M871 245h4
+M730 240h2
+M738 240h1
+M617 241h1
+M957 245h2
+M684 242h2
+M903 239h1
+M1006 246h1
+M1019 245h1
+M987 245h3
+M808 241h1
+M975 237h2
+M716 240h4
+M681 243h2
+M601 240h4
+M758 240h2
+M797 240h2
+M772 237h1
+M830 238h4
+M919 243h4
+M689 242h1
+M760 237h2
+M1012 236h4
+M671 238h1
+M860 238h1
+M953 238h4
+M836 246h1
+M745 245h2
+M753 241h1
+M689 236h2
+M942 236h1
+M965 245h1
+M1014 244h2
+M738 239h2
+M690 244h3
+M1011 238h4
+M877 237h2
+M872 240h4
+M959 243h2
+M686 239h1
+M684 246h4
+M648 244h3
+M920 240h4
+M703 246h2
+M873 238h2
+M780 238h3
+M717 245h2
+M720 245h4
+M886 244h1
+M664 244h4
+M784 241h4
+M623 241h4
+M985 242h4
+M618 238h4
+M794 237h1
+M762 240h3"/>
+<path stroke="#af8190" opacity=".65" d="M633 252h8
+M650 290h14
+M578 260h13
+M772 302h28
+M622 287h15
+M556 306h27
+M587 256h39
+M964 297h40
+M936 312h32
+M577 263h34
+M905 267h31
+M863 276h26
+M591 258h41
+M848 271h18
+M925 267h37
+M726 283h31
+M632 283h40
+M645 291h15
+M809 286h17
+M671 278h31
+M802 282h25
+M677 288h36
+M610 271h41
+M777 261h26
+M819 305h18
+M902 289h9
+M768 260h27
+M666 279h36
+M877 285h33
+M849 269h4
+M933 278h16
+M594 275h14
+M592 282h33
+M628 317h34
+M801 252h33
+M564 291h7
+M932 308h41
+M981 304h4
+M670 313h32
+M965 290h25
+M763 259h21
+M737 254h23
+M574 282h30
+M839 295h10
+M863 266h12
+M602 303h39"/>
+<path stroke="#ffca87" stroke-width="2" d="M872 251h17
+M842 254h33
+M863 257h21
+M848 260h67
+M869 263h36
+M847 266h57
+M863 269h39
+M835 272h60
+M855 275h58
+M854 278h30
+M871 281h26
+M872 284h16
+M847 287h24
+M843 290h64
+M870 293h26
+M861 296h46
+M854 299h37
+M849 302h48
+M858 305h37"/>
+<path fill="#111d32" d="M0 178Q323 100 560 227T832 320H0Z"/>
+<rect width="1200" height="320" fill="url(#ink)"/>
+<g fill="#0c1628">
+<path d="M841 320Q966 281 1020 232T1200 198V320Z"/>
+<path d="M933 256Q1065 237 1200 141V184Q1060 250 933 256"/>
+<g transform="translate(1067 161)">
+<path d="M-51 -61L-24 -45Q0 -54 24 -45L51 -61L44 -16C57 44 21 68 0 70C-39 67 -51 37 -44 -16Z"/>
+<g fill="#ffc674"><circle cx="-20" cy="-15" r="13"/><circle cx="20" cy="-15" r="13"/><path d="M-6 -2H6L0 9Z"/></g>
+<circle cx="-18" cy="-16" r="7"/><circle cx="18" cy="-16" r="7"/>
+<path d="M-30 11Q-28 36 -5 51M30 11Q28 36 5 51M-9 21L0 27 9 21" stroke="#545079" fill="none" stroke-width="3"/>
+</g></g>
+<g transform="translate(66 0)">
+<use xlink:href="#star" x="9" y="77"/>
+<text x="34" y="84" font-family="monospace" font-size="19" letter-spacing="4" fill="#ffcc97">ALANA  /  @NOCTUACODER</text>
+<text x="0" y="184" fill="#fff2dc" font-family="Georgia,serif" font-size="104" letter-spacing="-4">Noctua Lab</text>
+<path d="M4 230H55" stroke="#ffc486" stroke-width="2"/>
+<text x="74" y="237" font-size="24" font-family="sans-serif" fill="#ded6ec">Linux   ·   Wayland   ·   Local AI</text>
+</g></g></svg>

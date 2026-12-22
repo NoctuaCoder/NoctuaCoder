@@ -1,95 +1,35 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/hero-dark.svg" />
-  <img alt="Noctua Lab — Alana (@NoctuaCoder)" src="./assets/editorial/hero-light.svg" width="100%" />
-</picture>
-
-<br/><br/>
-
-[![Portfólio](https://img.shields.io/badge/portf%C3%B3lio-noctuacoder-3b342d?style=flat-square&logo=sparkles&logoColor=e8a24a)](https://noctuacoder.github.io/NoctuaCoder/portfolio.html)
-[![Open Source](https://img.shields.io/badge/open%20source-rust%20%26%20python-52473d?style=flat-square&logo=github&logoColor=f4efe6)](https://github.com/NoctuaCoder?tab=repositories)
-[![Desktop](https://img.shields.io/badge/desktop-cachyos%20%2F%20niri-695b4e?style=flat-square&logo=linux&logoColor=f4efe6)](https://github.com/NoctuaCoder/noctua-niri)
-[![English](https://img.shields.io/badge/language-EN-7d6c5d?style=flat-square)](./README.md)
-
-</div>
-
----
-
-<img align="right" src="./assets/noctua-bruxinha-lunar.gif" width="210" alt="Bruxinha animada com notebook e coruja, ilustrada pelo Sam" />
-
-**Alana** (`@NoctuaCoder`) — desenvolvedora independente criando **sistemas Linux silenciosos, runtimes de IA local e interfaces Wayland autorais**.
-
-Acredito em software que roda **localmente, de forma previsível e sem ruído**:
-
-- **Wayland & Desktop Linux** — Ambiente diário em **CachyOS**, **Niri** e **Quickshell (QML)** com animações *spring*, ergonomia limpa e estética noturna coesa.
-- **Infraestrutura de IA Local** — Agentes de código isolados em **Docker** (Python) e ferramentas **GGUF / `llama.cpp`** em Rust para autonomia offline.
-- **Código Aberto (Upstream)** — Contribuições cirúrgicas, testadas e documentadas em ferramentas Rust e Python (`vyncint/termlens` e ecossistema), sempre com **evidência acima de adjetivos**.
-
-<br clear="right" />
-
----
-
-### Projetos Públicos em Destaque
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/NoctuaCoder/noctua-niri">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-noctua-niri-dark.svg" />
-          <img alt="noctua-niri" src="./assets/editorial/card-noctua-niri-light.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/NoctuaCoder/ArbiterAI">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-arbiterai-dark.svg" />
-          <img alt="ArbiterAI" src="./assets/editorial/card-arbiterai-light.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/NoctuaCoder/voidkitty-llm">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-voidkitty-dark.svg" />
-          <img alt="voidkitty-llm" src="./assets/editorial/card-voidkitty-light.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-oss-dark.svg" />
-          <img alt="Contribuições Open Source" src="./assets/editorial/card-oss-light.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-### Stack Principal
-
-`Rust` · `Python` · `QML / Quickshell` · `TypeScript` · `Linux (CachyOS / Arch)` · `Wayland / Niri / Hyprland` · `Docker` · `llama.cpp / GGUF` · `Git & CI`
-
----
-
-<div align="center">
-
 <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/88x31-dark.svg" />
-    <img alt="Noctua Lab" src="./assets/editorial/88x31-light.svg" width="88" height="31" />
-  </picture>
+  <img width="100%" src="./assets/guanabara.svg" alt="Noctua Lab por Alana — uma coruja observa a Baía de Guanabara ao anoitecer"/>
 </a>
 
-<br/>
+<p align="center">
+  <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html"><b>Portfólio</b></a>　·　
+  <a href="https://github.com/NoctuaCoder?tab=repositories">Repositórios</a>　·　
+  <a href="./README.md">English</a>
+</p>
 
-<sub>Ferramentas silenciosas para mundos barulhentos · <a href="./README.md">English</a> · <a href="./README.pt-BR.md">Português (BR)</a></sub>
+<img align="right" width="128" src="./assets/noctua-bruxinha-lunar.gif" alt="Bruxinha programando ao lado de uma coruja, ilustrada pelo Sam"/>
 
-</div>
+### Oi, sou a Alana.
+
+Sou desenvolvedora independente no Brasil. Crio **interfaces para Linux** e **ferramentas para rodar IA localmente**.
+
+Meu laboratório é o próprio desktop que uso no dia a dia, com CachyOS. Uso QML para desenhar a interface, Rust para gerenciar modelos locais e Python para executar agentes de programação em contêineres.
+
+<br clear="right"/>
+
+### Projetos em destaque
+
+| Projeto | O que dá para fazer |
+| :--- | :--- |
+| **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** | Abrir aplicativos pelo teclado, consultar notificações anteriores e trocar de tema sem reiniciar o shell. <br/> `QML` `Niri` `Wayland` |
+| **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** | Descrever uma tarefa de programação e executar um agente local em um contêiner temporário. <br/> `Python` `Docker` `Ollama` |
+| **[voidkitty-llm](https://github.com/NoctuaCoder/voidkitty-llm)** | Baixar um modelo GGUF, conversar pelo terminal ou disponibilizar o modelo por uma API local. <br/> `Rust` `llama.cpp` |
+
+### Contribuições em código aberto
+
+Colaboro com o **[termlens](https://github.com/vyncint/termlens)**, uma ferramenta de testes para aplicativos de terminal. Minhas contribuições incluem [o tratamento de dimensões inválidas do terminal](https://github.com/vyncint/termlens/pull/178) e [a documentação dos dados que podem aparecer nos logs de testes que falham](https://github.com/vyncint/termlens/pull/1042).
+
+---
+
+<p align="center"><sub>Ferramentas silenciosas para mundos barulhentos　✦　<a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">Meus pull requests no termlens</a></sub></p>
