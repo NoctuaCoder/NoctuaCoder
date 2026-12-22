@@ -1,115 +1,95 @@
-<p align="center">
-  <img src="./assets/noctua-celestial-night.svg" alt="Cabeçalho Celestial Night com a constelação de Aquário animada" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">Olá 👋, eu sou Alana (NoctuaCoder)</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/hero-dark.svg" />
+  <img alt="Noctua Lab — Alana (@NoctuaCoder)" src="./assets/editorial/hero-light.svg" width="100%" />
+</picture>
 
-<h3 align="center">Sistemas Linux · Infraestrutura de IA Local · Interfaces Analógicas</h3>
+<br/><br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFE27A&center=true&vCenter=true&width=750&height=55&lines=Compilando+a+noite...;Convertendo+luz+estelar+em+c%C3%B3digo-fonte...;Linux+%C2%B7+IA+Local+%C2%B7+Autonomia+de+Software;Construindo+ferramentas+silenciosas+para+o+mundo" alt="Typing SVG" />
-</p>
+[![Portfólio](https://img.shields.io/badge/portf%C3%B3lio-noctuacoder-3b342d?style=flat-square&logo=sparkles&logoColor=e8a24a)](https://noctuacoder.github.io/NoctuaCoder/portfolio.html)
+[![Open Source](https://img.shields.io/badge/open%20source-rust%20%26%20python-52473d?style=flat-square&logo=github&logoColor=f4efe6)](https://github.com/NoctuaCoder?tab=repositories)
+[![Desktop](https://img.shields.io/badge/desktop-cachyos%20%2F%20niri-695b4e?style=flat-square&logo=linux&logoColor=f4efe6)](https://github.com/NoctuaCoder/noctua-niri)
+[![English](https://img.shields.io/badge/language-EN-7d6c5d?style=flat-square)](./README.md)
 
-<p align="center">
-Construindo sistemas silenciosos, runtimes de agentes de IA locais e interfaces refinadas para Linux desktop.
-</p>
-
-<p align="center">
-  <a href="./README.md">English</a> · <a href="./README.pt-BR.md">Português do Brasil</a> · <a href="./docs/PROFILE_PALETTE.md">Sistema de cores</a> · <a href="./docs/PROFILE_AUTOMATIONS.md">Automações</a>
-</p>
+</div>
 
 ---
 
-<h2 align="center">🚀 Sobre Mim</h2>
+<img align="right" src="./assets/noctua-bruxinha-lunar.gif" width="210" alt="Bruxinha animada com notebook e coruja, ilustrada pelo Sam" />
 
-<img align="right" src="./assets/noctua-bruxinha-lunar.gif" width="270" alt="Bruxinha animada com notebook e coruja, ilustrada por Sam"/>
+**Alana** (`@NoctuaCoder`) — desenvolvedora independente criando **sistemas Linux silenciosos, runtimes de IA local e interfaces Wayland autorais**.
 
-Aqui é a **Alana (Noctua Lab)** — desenvolvendo software de código aberto focado em **desktops Linux, modelos de linguagem locais e interfaces com estética analógica**.
+Acredito em software que roda **localmente, de forma previsível e sem ruído**:
 
-- 🔭 **Desktop Linux:** Construindo meu ambiente diário com **CachyOS, Niri e Wayland**, animações com física de molas e widgets customizados em QML/Quickshell.
-- ⚡ **IA Local & Tooling:** Desenvolvendo o **ArbiterAI** (agentes de código isolados em Docker) e o **voidkitty-llm** (gerenciador de modelos GGUF em Rust & orchestrador llama.cpp).
-- 📼 **Áudio Analógico & P2P:** Criando o **noctua-player** (interface Hi-Fi estilo gravador de rolo/fita) e o **noctua-drop** (transferências locais P2P sem nuvem).
-- 💡 **Filosofia:** Evidência antes de adjetivos. Sistemas silenciosos projetados para rodar localmente, com confiabilidade e elegância.
+- **Wayland & Desktop Linux** — Ambiente diário em **CachyOS**, **Niri** e **Quickshell (QML)** com animações *spring*, ergonomia limpa e estética noturna coesa.
+- **Infraestrutura de IA Local** — Agentes de código isolados em **Docker** (Python) e ferramentas **GGUF / `llama.cpp`** em Rust para autonomia offline.
+- **Código Aberto (Upstream)** — Contribuições cirúrgicas, testadas e documentadas em ferramentas Rust e Python (`vyncint/termlens` e ecossistema), sempre com **evidência acima de adjetivos**.
 
-<br clear="right"/>
-
----
-
-<h2 align="center">✦ Constelação de Projetos ✦</h2>
-
-| Área | Projeto | Papel no ecossistema |
-|---|---|---|
-| **Áudio analógico** | [**noctua-player**](https://github.com/NoctuaCoder/noctua-player) | Noctua — Analog Edition: Reprodutor de música Hi-Fi para Linux com estética de gravador de rolo/fita, integração MPRIS e streaming local. |
-| **Desktop Linux** | [**noctua-niri**](https://github.com/NoctuaCoder/noctua-niri) | Suíte moderna de dotfiles para Niri com animações elásticas, widgets Quickshell e ergonomia Wayland. |
-| **Infraestrutura de IA local** | [**ArbiterAI**](https://github.com/NoctuaCoder/ArbiterAI) | Runtime local para agentes de código que planeja tarefas, usa ferramentas, integra-se ao Git e executa trabalhos em sandboxes Docker efêmeros. |
-| **Ferramentas para LLMs** | [**voidkitty-llm**](https://github.com/NoctuaCoder/voidkitty-llm) | Ferramenta de alta performance em Rust para download de modelos GGUF e serving local com API compatível com OpenAI. |
-| **Transferências locais** | [**noctua-drop**](https://github.com/NoctuaCoder/noctua-drop) | Transferências locais P2P ultrarrápidas entre celular e desktop Linux, otimização de PDFs e conversão automatizada de fotos HEIC para JPG. |
-| **Diagnóstico silencioso** | [**nocturne-forge**](https://github.com/NoctuaCoder/nocturne-forge) | Telemetria silenciosa de hardware, verificação de GPU offload e diagnósticos de runtimes de IA local para estações Linux. |
+<br clear="right" />
 
 ---
 
-<h2 align="center">🤝 Conexões</h2>
+### Projetos Públicos em Destaque
 
-<p align="center">
-  <a href="https://github.com/NoctuaCoder">
-    <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-C4A5FF?labelColor=171D38&style=for-the-badge&logo=sparkles&logoColor=171D38" height="45" alt="Portfólio" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:38922657+NoctuaCoder@users.noreply.github.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/NoctuaCoder/noctua-niri">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-noctua-niri-dark.svg" />
+          <img alt="noctua-niri" src="./assets/editorial/card-noctua-niri-light.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/NoctuaCoder/ArbiterAI">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-arbiterai-dark.svg" />
+          <img alt="ArbiterAI" src="./assets/editorial/card-arbiterai-light.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/NoctuaCoder/voidkitty-llm">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-voidkitty-dark.svg" />
+          <img alt="voidkitty-llm" src="./assets/editorial/card-voidkitty-light.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/card-oss-dark.svg" />
+          <img alt="Contribuições Open Source" src="./assets/editorial/card-oss-light.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<h2 align="center">💻 Arsenal Técnico</h2>
+### Stack Principal
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,ts,linux,docker,bash,git,github,vscode,neovim,arch,qt" alt="Tech Stack Linha 1" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,markdown,figma,postman,powershell,postgres,redis,electron" alt="Tech Stack Linha 2" />
-</p>
+`Rust` · `Python` · `QML / Quickshell` · `TypeScript` · `Linux (CachyOS / Arch)` · `Wayland / Niri / Hyprland` · `Docker` · `llama.cpp / GGUF` · `Git & CI`
 
 ---
-
-<h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=NoctuaCoder&background=171D38&border=C4A5FF&stroke=86B8FF&ring=C4A5FF&fire=FFE27A&currStreakNum=FFE27A&sideNums=EAF0FF&currStreakLabel=C4A5FF&sideLabels=86B8FF&dates=EAF0FF&hide_border=false&border_radius=8" height="155" alt="GitHub Streak Stats" />
-</div>
+
+<a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/88x31-dark.svg" />
+    <img alt="Noctua Lab" src="./assets/editorial/88x31-light.svg" width="88" height="31" />
+  </picture>
+</a>
 
 <br/>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=NoctuaCoder&theme=transparent&show_icons=true&hide_border=true&bg_color=171D38&title_color=FFE27A&icon_color=86B8FF&text_color=EAF0FF&border_color=C4A5FF" width="49%" alt="Estatísticas do GitHub" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NoctuaCoder&layout=compact&theme=transparent&hide_border=true&bg_color=171D38&title_color=FFE27A&text_color=EAF0FF&border_color=C4A5FF" width="41%" alt="Linguagens de programação mais usadas" />
+<sub>Ferramentas silenciosas para mundos barulhentos · <a href="./README.md">English</a> · <a href="./README.pt-BR.md">Português (BR)</a></sub>
+
 </div>
-
----
-
-<h2 align="center">📈 Gráfico de Atividade</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NoctuaCoder&bg_color=171D38&color=E6EDF3&line=C4A5FF&point=FFE27A&area=true&hide_border=true&radius=16" width="100%" alt="Gráfico de Atividade"/>
-</p>
-
----
-
-<h2 align="center">⌘ Trilha de Contribuições</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NoctuaCoder/NoctuaCoder/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NoctuaCoder/NoctuaCoder/output/github-contribution-grid-snake.svg" />
-  <p align="center">
-    <img alt="Animação da cobra no gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/NoctuaCoder/NoctuaCoder/output/github-contribution-grid-snake.svg" />
-  </p>
-</picture>
-
-<p align="center">
-  <code>SISTEMAS LOCAIS · OPEN SOURCE · IA PRÁTICA · HARMONIA ANALÓGICA</code>
-</p>

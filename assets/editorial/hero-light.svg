@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFEAE0"/>
+    </linearGradient>
+    <radialGradient id="amber-light" cx="82%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#B86B1B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#B86B1B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lav-light" cx="14%" cy="84%" r="42%">
+      <stop offset="0%" stop-color="#5B4B8A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5B4B8A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#D6CDBC" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg-light)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#dots-light)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#amber-light)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#lav-light)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#DDD4C6" stroke-width="1.5"/>
+
+  <!-- Top editorial hairline & metadata -->
+  <text x="56" y="54" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#B86B1B">NOCTUA LAB  ·  OPEN SOURCE  ·  EST. 2018</text>
+  <text x="1144" y="54" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="13" letter-spacing="2" fill="#665E54">CACHYOS · WAYLAND · RUST · PYTHON</text>
+  <line x1="56" y1="74" x2="1144" y2="74" stroke="#DDD4C6" stroke-width="1"/>
+
+  <!-- Main editorial title -->
+  <text x="56" y="158" font-family="DejaVu Serif, Georgia, serif" font-size="68" font-weight="700" fill="#1C1917">Alana</text>
+  <text x="292" y="158" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="24" fill="#665E54">/ @NoctuaCoder</text>
+
+  <text x="56" y="206" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#665E54">Building quiet Linux systems, Docker-isolated local AI runtimes,</text>
+  <text x="56" y="238" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#665E54">and analog-inspired interfaces crafted for autonomy.</text>
+
+  <!-- Minimalist bottom craft tags -->
+  <g transform="translate(56, 268)">
+    <rect x="0" y="0" width="164" height="34" rx="8" fill="#ECE5D8" stroke="#DDD4C6" stroke-width="1"/>
+    <text x="82" y="22" text-anchor="middle" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#1C1917">LINUX / NIRI</text>
+
+    <rect x="176" y="0" width="162" height="34" rx="8" fill="#ECE5D8" stroke="#DDD4C6" stroke-width="1"/>
+    <text x="257" y="22" text-anchor="middle" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#1C1917">LOCAL AI</text>
+
+    <rect x="350" y="0" width="186" height="34" rx="8" fill="#ECE5D8" stroke="#DDD4C6" stroke-width="1"/>
+    <text x="443" y="22" text-anchor="middle" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#B86B1B">RUST &amp; PYTHON</text>
+  </g>
+
+  <!-- Right-side geometric Noctua crescent & owl mark -->
+  <g transform="translate(970, 195)">
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#DDD4C6" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="64" fill="#FBF9F5" stroke="#B86B1B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <!-- Stylized minimalist owl eyes + geometric beak + crescent -->
+    <path d="M -28 -26 L -14 -14 L 0 -22 L 14 -14 L 28 -26" fill="none" stroke="#1C1917" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-18" cy="0" r="12" fill="none" stroke="#1C1917" stroke-width="2.6"/>
+    <circle cx="18" cy="0" r="12" fill="none" stroke="#1C1917" stroke-width="2.6"/>
+    <circle cx="-18" cy="0" r="4.5" fill="#B86B1B"/>
+    <circle cx="18" cy="0" r="4.5" fill="#B86B1B"/>
+    <path d="M -5 14 L 0 23 L 5 14 Z" fill="#B86B1B"/>
+    <!-- Stars -->
+    <circle cx="-80" cy="-58" r="2.2" fill="#B86B1B"/>
+    <circle cx="76" cy="-46" r="2.5" fill="#5B4B8A"/>
+    <circle cx="66" cy="64" r="2.0" fill="#B86B1B"/>
+  </g>
+</svg>
