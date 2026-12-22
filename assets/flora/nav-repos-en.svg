@@ -1,8 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="88" viewBox="0 0 400 88">
-<title>Repositories</title>
-<path fill="#f5ebdf" d="M0 0H400V88H0Z"/>
-<rect x="7" y="5" width="386" height="78" rx="10" fill="#f5ebdf" stroke="#511c28" stroke-width="2"/>
-<g fill="none" stroke="#511c28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" transform="translate(25 22) scale(.94)"><path d="M7 38V9Q7 5 12 5H38V42H12Q2 40 10 33H38M15 6V32M21 14H32M21 20H29"/></g>
-<text x="206" y="54" fill="#511c28" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="29" font-weight="bold">Repositories</text>
-<path transform="translate(6 0)" fill="#511c28" d="M355 29Q356 42 368 44Q356 46 355 59Q354 46 342 44Q354 42 355 29M369 23Q370 30 376 31Q370 32 369 39Q368 32 362 31Q368 30 369 23"/>
+  <title>Repositories</title>
+  <defs>
+    <linearGradient id="bg_nav_repos_en" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#561e2c"/>
+      <stop offset="100%" stop-color="#3e141f"/>
+    </linearGradient>
+    <radialGradient id="glow_nav_repos_en" cx="85%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f5ebdf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f5ebdf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip_nav_repos_en">
+      <rect x="6" y="6" width="388" height="76" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Moldura externa creme (casa com a borda do banner e dos cards Flora) -->
+  <rect width="400" height="88" fill="#f5ebdf"/>
+
+  <!-- Corpo bordô veludo -->
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#bg_nav_repos_en)"/>
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#glow_nav_repos_en)"/>
+
+  <!-- Flor botânica sutil no canto direito (estilo Flora) -->
+  <g clip-path="url(#clip_nav_repos_en)" opacity="0.16" fill="#f5ebdf" transform="translate(362 66)">
+    <circle cx="0" cy="-16" r="14"/>
+    <circle cx="15" cy="-5" r="14"/>
+    <circle cx="9" cy="13" r="14"/>
+    <circle cx="-9" cy="13" r="14"/>
+    <circle cx="-15" cy="-5" r="14"/>
+    <circle cx="0" cy="0" r="8" fill="#3e141f"/>
+  </g>
+
+  <!-- Borda dupla editorial -->
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="none" stroke="#f5ebdf" stroke-opacity="0.72" stroke-width="1.6"/>
+  <rect x="12" y="12" width="376" height="64" rx="9" fill="none" stroke="#f5ebdf" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Ícone esquerdo -->
+  <g fill="none" stroke="#f5ebdf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(31 27)"><path d="M5 4 H28 Q31 4 31 7 V31 Q31 33 28 33 H8 Q4 33 4 29 V7 Q4 4 7 4 Z"/><path d="M4 27 Q4 24 8 24 H31"/><path d="M11 11 H24 M11 16.5 H21"/></g>
+
+  <!-- Rótulo serifado elegante -->
+  <text x="208" y="53" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="24" font-weight="bold" letter-spacing="0.4" fill="#f5ebdf">Repositories</text>
+
+  <!-- Estrelinhas celestiais à direita -->
+  <path fill="#f5ebdf" d="M356 30 Q357 42 368 44 Q357 46 356 58 Q355 46 344 44 Q355 42 356 30 Z"/>
+  <path fill="#f5ebdf" opacity="0.85" d="M372 24 Q373 30 378 31 Q373 32 372 38 Q371 32 366 31 Q371 30 372 24 Z"/>
 </svg>

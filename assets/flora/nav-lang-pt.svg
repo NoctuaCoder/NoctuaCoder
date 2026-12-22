@@ -1,8 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="88" viewBox="0 0 400 88">
-<title>English</title>
-<path fill="#f5ebdf" d="M0 0H400V88H0Z"/>
-<rect x="7" y="5" width="386" height="78" rx="10" fill="#c7d9ee" stroke="#511c28" stroke-width="2"/>
-<g fill="none" stroke="#511c28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" transform="translate(25 22) scale(.94)"><circle cx="23" cy="23" r="20"/><ellipse cx="23" cy="23" rx="9" ry="20"/><path d="M4 23H42M7 12H39M7 34H39"/></g>
-<text x="206" y="54" fill="#511c28" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="29" font-weight="bold">English</text>
-<path transform="translate(6 0)" fill="#511c28" d="M355 29Q356 42 368 44Q356 46 355 59Q354 46 342 44Q354 42 355 29M369 23Q370 30 376 31Q370 32 369 39Q368 32 362 31Q368 30 369 23"/>
+  <title>English</title>
+  <defs>
+    <linearGradient id="bg_nav_lang_pt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#561e2c"/>
+      <stop offset="100%" stop-color="#3e141f"/>
+    </linearGradient>
+    <radialGradient id="glow_nav_lang_pt" cx="85%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#bfd7f5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bfd7f5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip_nav_lang_pt">
+      <rect x="6" y="6" width="388" height="76" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Moldura externa creme (casa com a borda do banner e dos cards Flora) -->
+  <rect width="400" height="88" fill="#f5ebdf"/>
+
+  <!-- Corpo bordô veludo -->
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#bg_nav_lang_pt)"/>
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#glow_nav_lang_pt)"/>
+
+  <!-- Flor botânica sutil no canto direito (estilo Flora) -->
+  <g clip-path="url(#clip_nav_lang_pt)" opacity="0.16" fill="#bfd7f5" transform="translate(362 66)">
+    <circle cx="0" cy="-16" r="14"/>
+    <circle cx="15" cy="-5" r="14"/>
+    <circle cx="9" cy="13" r="14"/>
+    <circle cx="-9" cy="13" r="14"/>
+    <circle cx="-15" cy="-5" r="14"/>
+    <circle cx="0" cy="0" r="8" fill="#3e141f"/>
+  </g>
+
+  <!-- Borda dupla editorial -->
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="none" stroke="#bfd7f5" stroke-opacity="0.72" stroke-width="1.6"/>
+  <rect x="12" y="12" width="376" height="64" rx="9" fill="none" stroke="#f5ebdf" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Ícone esquerdo -->
+  <g fill="none" stroke="#bfd7f5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(31 26)"><circle cx="17" cy="18" r="14"/><ellipse cx="17" cy="18" rx="6.5" ry="14"/><path d="M3.5 18 H30.5 M5.5 11.5 H28.5 M5.5 24.5 H28.5"/></g>
+
+  <!-- Rótulo serifado elegante -->
+  <text x="208" y="53" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="26" font-weight="bold" letter-spacing="0.4" fill="#bfd7f5">English</text>
+
+  <!-- Estrelinhas celestiais à direita -->
+  <path fill="#bfd7f5" d="M356 30 Q357 42 368 44 Q357 46 356 58 Q355 46 344 44 Q355 42 356 30 Z"/>
+  <path fill="#f5ebdf" opacity="0.85" d="M372 24 Q373 30 378 31 Q373 32 372 38 Q371 32 366 31 Q371 30 372 24 Z"/>
 </svg>
