@@ -1,5 +1,5 @@
 <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html">
-  <img width="100%" src="./assets/guanabara.svg" alt="Noctua Lab por Alana — uma coruja observa a Baía de Guanabara ao anoitecer"/>
+  <img width="100%" src="./assets/papelaria/noctua-pt.svg" alt="Noctua Lab por Alana · Interfaces Linux e IA local · Brasil"/>
 </a>
 
 <p align="center">
@@ -8,28 +8,24 @@
   <a href="./README.md">English</a>
 </p>
 
-<img align="right" width="128" src="./assets/noctua-bruxinha-lunar.gif" alt="Bruxinha programando ao lado de uma coruja, ilustrada pelo Sam"/>
+<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/papelaria/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/papelaria/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/voidkitty-llm"><img src="./assets/papelaria/voidkitty.svg" width="33%" alt="voidkitty-llm — Rust / llama.cpp"/></a></p>
 
-### Oi, sou a Alana.
+<img align="right" width="116" src="./assets/noctua-bruxinha-lunar.gif" alt="Bruxinha programando ao lado de uma coruja, ilustrada pelo Sam"/>
 
-Sou desenvolvedora independente no Brasil. Crio **interfaces para Linux** e **ferramentas para rodar IA localmente**.
+### Oi, sou a Alana!
 
-Meu laboratório é o próprio desktop que uso no dia a dia, com CachyOS. Uso QML para desenhar a interface, Rust para gerenciar modelos locais e Python para executar agentes de programação em contêineres.
+Crio interfaces para Linux e ferramentas para rodar IA localmente. É no meu desktop com CachyOS que experimento novos atalhos, layouts e temas.
 
 <br clear="right"/>
 
-### Projetos em destaque
+- **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** · Um lançador por teclado, histórico de notificações e troca de temas em tempo real no Niri.
+- **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · Um agente de programação que usa o Ollama e executa tarefas em contêineres temporários do Docker.
+- **[voidkitty-llm](https://github.com/NoctuaCoder/voidkitty-llm)** · Uma ferramenta em Rust para baixar modelos GGUF, conversar no terminal e oferecer uma API local.
 
-| Projeto | O que dá para fazer |
-| :--- | :--- |
-| **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** | Abrir aplicativos pelo teclado, consultar notificações anteriores e trocar de tema sem reiniciar o shell. <br/> `QML` `Niri` `Wayland` |
-| **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** | Descrever uma tarefa de programação e executar um agente local em um contêiner temporário. <br/> `Python` `Docker` `Ollama` |
-| **[voidkitty-llm](https://github.com/NoctuaCoder/voidkitty-llm)** | Baixar um modelo GGUF, conversar pelo terminal ou disponibilizar o modelo por uma API local. <br/> `Rust` `llama.cpp` |
+<img width="100%" src="./assets/papelaria/faixa-pt.svg" alt="Código aberto · Feito no Brasil"/>
 
-### Contribuições em código aberto
+Também colaboro com o **[termlens](https://github.com/vyncint/termlens)**, uma ferramenta de testes para aplicativos de terminal.
 
-Colaboro com o **[termlens](https://github.com/vyncint/termlens)**, uma ferramenta de testes para aplicativos de terminal. Minhas contribuições incluem [o tratamento de dimensões inválidas do terminal](https://github.com/vyncint/termlens/pull/178) e [a documentação dos dados que podem aparecer nos logs de testes que falham](https://github.com/vyncint/termlens/pull/1042).
-
----
+[Tratamento de dimensões inválidas do terminal ↗](https://github.com/vyncint/termlens/pull/178) · [O que os logs de testes podem revelar ↗](https://github.com/vyncint/termlens/pull/1042)
 
 <p align="center"><sub>Ferramentas silenciosas para mundos barulhentos　✦　<a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">Meus pull requests no termlens</a></sub></p>

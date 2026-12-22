@@ -1,5 +1,5 @@
 <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html">
-  <img width="100%" src="./assets/guanabara.svg" alt="Noctua Lab by Alana — an owl overlooking Guanabara Bay at dusk"/>
+  <img width="100%" src="./assets/papelaria/noctua-en.svg" alt="Noctua Lab by Alana · Linux desktops and local AI · Brazil"/>
 </a>
 
 <p align="center">
@@ -8,28 +8,24 @@
   <a href="./README.pt-BR.md">Português (BR)</a>
 </p>
 
-<img align="right" width="128" src="./assets/noctua-bruxinha-lunar.gif" alt="Little witch coding beside an owl, illustrated by Sam"/>
+<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/papelaria/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/papelaria/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/voidkitty-llm"><img src="./assets/papelaria/voidkitty.svg" width="33%" alt="voidkitty-llm — Rust / llama.cpp"/></a></p>
 
-### Hi, I’m Alana.
+<img align="right" width="116" src="./assets/noctua-bruxinha-lunar.gif" alt="Little witch coding beside an owl, illustrated by Sam"/>
 
-I’m an independent developer from Brazil. I build **Linux desktops** and **tools for running AI locally**.
+### Hi, I’m Alana!
 
-My test bench is my own CachyOS desktop. I use QML to shape the interface, Rust to manage local models and Python to run coding agents in containers.
+I build Linux desktops and tools for running AI locally. My own CachyOS desktop is where I try out new keyboard shortcuts, layouts and themes.
 
 <br clear="right"/>
 
-### Selected projects
+- **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** · A keyboard launcher, notification history and live theme switching for Niri.
+- **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · A local coding agent that runs tasks in temporary Docker containers with Ollama.
+- **[voidkitty-llm](https://github.com/NoctuaCoder/voidkitty-llm)** · A Rust tool to download GGUF models, chat in the terminal and serve a local API.
 
-| Project | What you can do with it |
-| :--- | :--- |
-| **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** | Launch apps from the keyboard, revisit notifications and switch themes without restarting the shell. <br/> `QML` `Niri` `Wayland` |
-| **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** | Describe a coding task and run a local agent in a temporary Docker container. <br/> `Python` `Docker` `Ollama` |
-| **[voidkitty-llm](https://github.com/NoctuaCoder/voidkitty-llm)** | Download a GGUF model, chat in the terminal or serve it through a local API. <br/> `Rust` `llama.cpp` |
+<img width="100%" src="./assets/papelaria/faixa-en.svg" alt="Open source · Made in Brazil"/>
 
-### Open source contributions
+I also contribute to **[termlens](https://github.com/vyncint/termlens)**, a tool for testing terminal applications.
 
-I contribute to **[termlens](https://github.com/vyncint/termlens)**, a tool for testing terminal applications. Two examples are [handling invalid terminal sizes](https://github.com/vyncint/termlens/pull/178) and [documenting what failed tests can reveal in logs](https://github.com/vyncint/termlens/pull/1042).
-
----
+[Handling invalid terminal sizes ↗](https://github.com/vyncint/termlens/pull/178) · [What test logs can reveal ↗](https://github.com/vyncint/termlens/pull/1042)
 
 <p align="center"><sub>Quiet tools for noisy worlds　✦　<a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">All my termlens pull requests</a></sub></p>
