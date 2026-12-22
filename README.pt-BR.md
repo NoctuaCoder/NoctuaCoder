@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html"><img width="33%" src="./assets/flora/nav-portfolio-pt.svg" alt="Portfólio"/></a><a href="https://github.com/NoctuaCoder?tab=repositories"><img width="33%" src="./assets/flora/nav-repos-pt.svg" alt="Repositórios"/></a><a href="./README.md"><img width="33%" src="./assets/flora/nav-lang-pt.svg" alt="English"/></a></p>
 
-<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/flora/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/flora/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/voidkitty-llm"><img src="./assets/flora/voidkitty.svg" width="33%" alt="voidkitty-llm — Rust / llama.cpp"/></a></p>
+<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/flora/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/flora/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/noctua-llm"><img src="./assets/flora/noctua-llm.svg" width="33%" alt="noctua-llm — Rust / llama.cpp"/></a></p>
 
 ### Sobre NoctuaCoder
 
@@ -12,7 +12,7 @@ Crio interfaces para Linux e ferramentas para rodar IA localmente. É no meu des
 
 - **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** · Um lançador por teclado, histórico de notificações e troca de temas em tempo real no Niri.
 - **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · Um agente de programação que usa o Ollama e executa tarefas em contêineres temporários do Docker.
-- **[voidkitty-llm](https://github.com/NoctuaCoder/voidkitty-llm)** · Uma ferramenta em Rust para baixar modelos GGUF, conversar no terminal e oferecer uma API local.
+- **[noctua-llm](https://github.com/NoctuaCoder/noctua-llm)** · Uma ferramenta em Rust para baixar modelos GGUF, conversar no terminal e oferecer uma API local.
 
 <img width="100%" src="./assets/flora/faixa-pt.svg" alt="Código aberto · Feito no Brasil"/>
 
