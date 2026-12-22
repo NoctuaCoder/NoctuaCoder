@@ -1,47 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="88" viewBox="0 0 400 88">
   <title>Portfólio</title>
   <defs>
-    <linearGradient id="bg_nav_portfolio_pt" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#561e2c"/>
-      <stop offset="100%" stop-color="#3e141f"/>
+    <linearGradient id="p_nav_portfolio_pt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdf9f3"/>
+      <stop offset="100%" stop-color="#f4e9dc"/>
     </linearGradient>
-    <radialGradient id="glow_nav_portfolio_pt" cx="85%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#e5a3b0" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#e5a3b0" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip_nav_portfolio_pt">
+    <clipPath id="c_nav_portfolio_pt">
       <rect x="6" y="6" width="388" height="76" rx="14"/>
     </clipPath>
   </defs>
 
-  <!-- Moldura externa creme (casa com a borda do banner e dos cards Flora) -->
   <rect width="400" height="88" fill="#f5ebdf"/>
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#p_nav_portfolio_pt)"/>
 
-  <!-- Corpo bordô veludo -->
-  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#bg_nav_portfolio_pt)"/>
-  <rect x="6" y="6" width="388" height="76" rx="14" fill="url(#glow_nav_portfolio_pt)"/>
-
-  <!-- Flor botânica sutil no canto direito (estilo Flora) -->
-  <g clip-path="url(#clip_nav_portfolio_pt)" opacity="0.16" fill="#e5a3b0" transform="translate(362 66)">
+  <!-- Flor aquarelada bem suave no canto direito -->
+  <g clip-path="url(#c_nav_portfolio_pt)" opacity="0.55" fill="#f4dce2" transform="translate(366 68)">
     <circle cx="0" cy="-16" r="14"/>
     <circle cx="15" cy="-5" r="14"/>
     <circle cx="9" cy="13" r="14"/>
     <circle cx="-9" cy="13" r="14"/>
     <circle cx="-15" cy="-5" r="14"/>
-    <circle cx="0" cy="0" r="8" fill="#3e141f"/>
+    <circle cx="0" cy="0" r="7" fill="#fdf9f3"/>
   </g>
 
-  <!-- Borda dupla editorial -->
-  <rect x="6" y="6" width="388" height="76" rx="14" fill="none" stroke="#e5a3b0" stroke-opacity="0.72" stroke-width="1.6"/>
-  <rect x="12" y="12" width="376" height="64" rx="9" fill="none" stroke="#f5ebdf" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Borda dupla delicada de papelaria -->
+  <rect x="6" y="6" width="388" height="76" rx="14" fill="none" stroke="#511c28" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="12" y="12" width="376" height="64" rx="9" fill="none" stroke="#c97a8c" stroke-opacity="0.42" stroke-width="1"/>
 
-  <!-- Ícone esquerdo -->
-  <g fill="none" stroke="#e5a3b0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(30 27)"><path d="M2 8 Q2 5 5 5 H14 L18 9 H32 Q35 9 35 12 V29 Q35 32 32 32 H5 Q2 32 2 29 Z"/><path d="M2 14 H35" stroke-opacity="0.7"/><path d="M18.5 16.5 Q19.2 21.5 24 22.2 Q19.2 22.9 18.5 28 Q17.8 22.9 13 22.2 Q17.8 21.5 18.5 16.5 Z" fill="#e5a3b0" stroke="none"/></g>
+  <g fill="none" stroke="#c97a8c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(30 27)"><path d="M2 8 Q2 5 5 5 H14 L18 9 H32 Q35 9 35 12 V29 Q35 32 32 32 H5 Q2 32 2 29 Z"/><path d="M2 14 H35" stroke-opacity="0.55"/></g>
 
-  <!-- Rótulo serifado elegante -->
-  <text x="208" y="53" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="26" font-weight="bold" letter-spacing="0.4" fill="#f5ebdf">Portfólio</text>
+  <text x="206" y="53" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="26" font-weight="bold" letter-spacing="0.4" fill="#511c28">Portfólio</text>
 
-  <!-- Estrelinhas celestiais à direita -->
-  <path fill="#e5a3b0" d="M356 30 Q357 42 368 44 Q357 46 356 58 Q355 46 344 44 Q355 42 356 30 Z"/>
-  <path fill="#f5ebdf" opacity="0.85" d="M372 24 Q373 30 378 31 Q373 32 372 38 Q371 32 366 31 Q371 30 372 24 Z"/>
+  <!-- Seta editorial minimalista (combinando com os cards Flora) -->
+  <path fill="none" stroke="#c97a8c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M350 51 L364 37 M353 37 H364 V48"/>
 </svg>
