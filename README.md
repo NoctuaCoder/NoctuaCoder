@@ -18,6 +18,6 @@ I build Linux desktops and tools for running AI locally. My own CachyOS desktop 
 
 I also contribute to **[termlens](https://github.com/vyncint/termlens)**, a tool for testing terminal applications.
 
-[Handling invalid terminal sizes ↗](https://github.com/vyncint/termlens/pull/178) · [Escaping DEL and C1 controls in OSC entries ↗](https://github.com/vyncint/termlens/pull/1036) · [What test logs can reveal ↗](https://github.com/vyncint/termlens/pull/1042)
+[Handling invalid terminal sizes ↗](https://github.com/vyncint/termlens/pull/178) · [Escaping DEL and C1 controls in OSC entries ↗](https://github.com/vyncint/termlens/pull/1036) · [What test logs can reveal ↗](https://github.com/vyncint/termlens/pull/1042) · [Fixing fourteen documentation inaccuracies ↗](https://github.com/vyncint/termlens/pull/1048)
 
 <p align="center"><sub>Quiet tools for noisy worlds · <a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">All my termlens pull requests</a></sub></p>
