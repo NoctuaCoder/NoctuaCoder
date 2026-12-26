@@ -1,10 +1,10 @@
 <a href="https://noctuacoder.github.io/NoctuaCoder/portfolio-en.html">
-  <img width="100%" src="./assets/flora/noctua-en.svg" alt="NoctuaCoder · Linux desktops and local AI · Brazil"/>
+  <img width="100%" src="./assets/lunar/01-banner.svg" alt="NoctuaCoder · Linux desktops and local AI · Brazil"/>
 </a>
 
-<p align="center"><a href="https://noctuacoder.github.io/NoctuaCoder/portfolio-en.html"><img width="33%" src="./assets/flora/nav-portfolio-en.svg" alt="Portfolio"/></a><a href="https://github.com/NoctuaCoder?tab=repositories"><img width="33%" src="./assets/flora/nav-repos-en.svg" alt="Repositories"/></a><a href="./README.pt-BR.md"><img width="33%" src="./assets/flora/nav-lang-en.svg" alt="Português (BR)"/></a></p>
+<p align="center"><a href="https://noctuacoder.github.io/NoctuaCoder/portfolio-en.html"><img width="33%" src="./assets/lunar/02-nav-folder.svg" alt="Portfolio"/></a><a href="https://github.com/NoctuaCoder?tab=repositories"><img width="33%" src="./assets/lunar/03-nav-repo.svg" alt="Repositories"/></a><a href="./README.pt-BR.md"><img width="33%" src="./assets/lunar/04-nav-globe.svg" alt="Português (BR)"/></a></p>
 
-<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/flora/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/flora/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/noctua-llm"><img src="./assets/flora/noctua-llm.svg" width="33%" alt="noctua-llm — Rust / llama.cpp"/></a></p>
+<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/lunar/05-noctua-niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/lunar/06-arbiterai.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/noctua-llm"><img src="./assets/lunar/07-noctua-llm.svg" width="33%" alt="noctua-llm — Rust / llama.cpp"/></a></p>
 
 ### About NoctuaCoder
 
@@ -14,7 +14,7 @@ I build Linux desktops and tools for running AI locally. My own CachyOS desktop 
 - **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · A local coding agent that runs tasks in temporary Docker containers with Ollama.
 - **[noctua-llm](https://github.com/NoctuaCoder/noctua-llm)** · A Rust tool to download GGUF models, chat in the terminal and serve a local API.
 
-<img width="100%" src="./assets/flora/faixa-en.svg" alt="Open source · Made in Brazil"/>
+<img width="100%" src="./assets/lunar/08-divider.svg" alt="Open source · Made in Brazil"/>
 
 I also contribute to **[termlens](https://github.com/vyncint/termlens)**, a tool for testing terminal applications.
 
