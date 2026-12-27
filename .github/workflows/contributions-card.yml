@@ -1,0 +1,47 @@
+name: Update Contributions Card
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_contributions_card.py"
+      - ".github/workflows/contributions-card.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    name: Generate Contributions SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate contribution SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/generate_contributions_card.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- assets/contributions-en.svg assets/contributions-pt.svg; then
+            echo "Contributions cards are already up to date."
+            exit 0
+          fi
+          git add assets/contributions-en.svg assets/contributions-pt.svg
+          git commit -m "Update contributions graph cards"
+          git push
