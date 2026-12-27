@@ -20,4 +20,8 @@ Também colaboro com o **[termlens](https://github.com/vyncint/termlens)**, uma 
 
 [Tratamento de dimensões inválidas do terminal ↗](https://github.com/vyncint/termlens/pull/178) · [Escape de controles DEL e C1 em sequências OSC ↗](https://github.com/vyncint/termlens/pull/1036) · [O que os logs de testes podem revelar ↗](https://github.com/vyncint/termlens/pull/1042) · [Correção de 14 imprecisões na documentação ↗](https://github.com/vyncint/termlens/pull/1048)
 
+<p align="center">
+  <img width="100%" src="./assets/contributions-pt.svg" alt="Contribuições de NoctuaCoder no GitHub"/>
+</p>
+
 <p align="center"><sub>Ferramentas silenciosas para mundos barulhentos · <a href="https://github.com/vyncint/termlens/pulls?q=author%3ANoctuaCoder">Meus pull requests no termlens</a></sub></p>
