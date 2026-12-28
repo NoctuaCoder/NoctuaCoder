@@ -4,13 +4,13 @@
 
 <p align="center"><a href="https://noctuacoder.github.io/NoctuaCoder/portfolio.html"><img width="33%" src="./assets/flora/nav-portfolio-pt.svg" alt="Portfólio"/></a><a href="https://github.com/NoctuaCoder?tab=repositories"><img width="33%" src="./assets/flora/nav-repos-pt.svg" alt="Repositórios"/></a><a href="./README.md"><img width="33%" src="./assets/flora/nav-lang-pt.svg" alt="English"/></a></p>
 
-<p align="center"><a href="https://github.com/NoctuaCoder/noctua-niri"><img src="./assets/flora/niri.svg" width="33%" alt="Noctua Niri — QML / Wayland"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/flora/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/noctua-llm"><img src="./assets/flora/noctua-llm.svg" width="33%" alt="noctua-llm — Rust / llama.cpp"/></a></p>
+<p align="center"><a href="https://github.com/NoctuaCoder/noctua-doctor"><img src="./assets/flora/doctor.svg" width="33%" alt="Noctua Doctor — Python / MCP"/></a><a href="https://github.com/NoctuaCoder/ArbiterAI"><img src="./assets/flora/arbiter.svg" width="33%" alt="ArbiterAI — Python / Docker"/></a><a href="https://github.com/NoctuaCoder/noctua-llm"><img src="./assets/flora/noctua-llm.svg" width="33%" alt="noctua-llm — Rust / llama.cpp"/></a></p>
 
 ### Sobre NoctuaCoder
 
 Crio interfaces para Linux e ferramentas para rodar IA localmente. É no meu desktop com CachyOS que experimento novos atalhos, layouts e temas.
 
-- **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** · Suíte de desktop em QML/Quickshell para Niri no Wayland — launcher por teclado, central de notificações, tela de bloqueio PAM e temas ao vivo.
+- **[Noctua Doctor](https://github.com/NoctuaCoder/noctua-doctor)** · CLI local-first de diagnóstico e preflight de configurações e protocolo MCP em Python 3.11+ — zero dependências de runtime, probe JSON/SSE em loopback e licença MIT.
 - **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · Agente local de programação em sandbox que executa tarefas em contêineres Docker efêmeros com Ollama, FastAPI e WebSockets em tempo real.
 - **[noctua-llm](https://github.com/NoctuaCoder/noctua-llm)** · Runtime local leve de LLMs em Rust sobre `llama.cpp` — baixa modelos GGUF, roda chat no terminal e sobe uma API compatível com OpenAI.
 
