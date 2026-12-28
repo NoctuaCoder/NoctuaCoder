@@ -18,7 +18,7 @@ Crio interfaces para Linux e ferramentas para rodar IA localmente. É no meu des
 
 Também colaboro com o **[termlens](https://github.com/vyncint/termlens)**, uma ferramenta de testes para aplicativos de terminal.
 
-[Tratamento de dimensões inválidas do terminal ↗](https://github.com/vyncint/termlens/pull/178) · [Escape de controles DEL e C1 em sequências OSC ↗](https://github.com/vyncint/termlens/pull/1036) · [O que os logs de testes podem revelar ↗](https://github.com/vyncint/termlens/pull/1042) · [Correção de 14 imprecisões na documentação ↗](https://github.com/vyncint/termlens/pull/1048)
+[Tratamento de dimensões inválidas do terminal ↗](https://github.com/vyncint/termlens/pull/178) · [Escape de controles DEL e C1 em sequências OSC ↗](https://github.com/vyncint/termlens/pull/1036) · [O que os logs de testes podem revelar ↗](https://github.com/vyncint/termlens/pull/1042) · [Correção de 14 imprecisões na documentação ↗](https://github.com/vyncint/termlens/pull/1048) · [Guia rápido e testes de integração ↗](https://github.com/vyncint/termlens/pull/1051)
 
 <p align="center">
   <img width="100%" src="./assets/contributions-pt.svg" alt="Contribuições de NoctuaCoder no GitHub"/>
