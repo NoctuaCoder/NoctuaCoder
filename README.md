@@ -14,6 +14,8 @@ I build Linux desktops and tools for running AI locally. My own CachyOS desktop 
 - **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · A local coding agent that runs tasks in temporary Docker containers with Ollama.
 - **[noctua-llm](https://github.com/NoctuaCoder/noctua-llm)** · A Rust tool to download GGUF models, chat in the terminal and serve a local API.
 
+I hold 17 AI credentials from Google, Anthropic, OpenAI and Hugging Face — generative AI, prompt design, agents, MCP and applied AI. [LinkedIn ↗](https://www.linkedin.com/in/alanascanferla)
+
 <img width="100%" src="./assets/lunar/08-divider.svg" alt="Open source · Made in Brazil"/>
 
 I also contribute to **[termlens](https://github.com/vyncint/termlens)**, a tool for testing terminal applications.
