@@ -10,9 +10,9 @@
 
 Crio interfaces para Linux e ferramentas para rodar IA localmente. É no meu desktop com CachyOS que experimento novos atalhos, layouts e temas.
 
-- **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** · Um lançador por teclado, histórico de notificações e troca de temas em tempo real no Niri.
-- **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · Um agente de programação que usa o Ollama e executa tarefas em contêineres temporários do Docker.
-- **[noctua-llm](https://github.com/NoctuaCoder/noctua-llm)** · Uma ferramenta em Rust para baixar modelos GGUF, conversar no terminal e oferecer uma API local.
+- **[Noctua Niri](https://github.com/NoctuaCoder/noctua-niri)** · Suíte de desktop em QML/Quickshell para Niri no Wayland — launcher por teclado, central de notificações, tela de bloqueio PAM e temas ao vivo.
+- **[ArbiterAI](https://github.com/NoctuaCoder/ArbiterAI)** · Agente local de programação em sandbox que executa tarefas em contêineres Docker efêmeros com Ollama, FastAPI e WebSockets em tempo real.
+- **[noctua-llm](https://github.com/NoctuaCoder/noctua-llm)** · Runtime local leve de LLMs em Rust sobre `llama.cpp` — baixa modelos GGUF, roda chat no terminal e sobe uma API compatível com OpenAI.
 
 Tenho 17 credenciais de IA do Google, da Anthropic, da OpenAI e da Hugging Face — IA generativa, design de prompts, agentes, MCP e IA aplicada. [LinkedIn ↗](https://www.linkedin.com/in/alanascanferla)
 
