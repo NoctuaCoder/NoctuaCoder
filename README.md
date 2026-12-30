@@ -18,9 +18,11 @@ I hold 18 AI credentials from Google, Anthropic, OpenAI and Hugging Face — gen
 
 <img width="100%" src="./assets/lunar/08-divider.svg" alt="Open source · Made in Brazil"/>
 
-I also contribute to **[termlens](https://github.com/vyncint/termlens)**, a tool for testing terminal applications.
+I also contribute upstream to open-source AI security and developer tools:
 
-[Handling invalid terminal sizes ↗](https://github.com/vyncint/termlens/pull/178) · [Escaping DEL and C1 controls in OSC entries ↗](https://github.com/vyncint/termlens/pull/1036) · [What test logs can reveal ↗](https://github.com/vyncint/termlens/pull/1042) · [Fixing fourteen documentation inaccuracies ↗](https://github.com/vyncint/termlens/pull/1048) · [Cheat sheet & integration tests ↗](https://github.com/vyncint/termlens/pull/1051)
+- **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)** (Python · AI Red Teaming) — [ShieldGemmaScorer float-scale & HarmCategory refactor (#5580) ↗](https://github.com/microsoft/PyRIT/pull/5580)
+- **[vyncint/termlens](https://github.com/vyncint/termlens)** (Rust · Headless PTY harness) — [Terminal sizing (#178) ↗](https://github.com/vyncint/termlens/pull/178) · [OSC control escaping (#1036) ↗](https://github.com/vyncint/termlens/pull/1036) · [Test logs (#1042) ↗](https://github.com/vyncint/termlens/pull/1042) · [14 doc fixes (#1048) ↗](https://github.com/vyncint/termlens/pull/1048) · [Cheat sheet & integration tests (#1051) ↗](https://github.com/vyncint/termlens/pull/1051)
+- **[vyncint/mossaic](https://github.com/vyncint/mossaic)** (Rust · GitHub graph art) — [First external template: Owl (#162) ↗](https://github.com/vyncint/mossaic/pull/162)
 
 <p align="center">
   <img width="100%" src="./assets/contributions-en.svg" alt="NoctuaCoder GitHub contributions"/>

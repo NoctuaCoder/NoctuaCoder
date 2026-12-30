@@ -18,9 +18,11 @@ Tenho 18 credenciais de IA do Google, da Anthropic, da OpenAI e da Hugging Face 
 
 <img width="100%" src="./assets/flora/faixa-pt.svg" alt="Código aberto · Feito no Brasil"/>
 
-Também colaboro com o **[termlens](https://github.com/vyncint/termlens)**, uma ferramenta de testes para aplicativos de terminal.
+Também contribuo upstream em ferramentas open-source de segurança de IA e desenvolvimento:
 
-[Tratamento de dimensões inválidas do terminal ↗](https://github.com/vyncint/termlens/pull/178) · [Escape de controles DEL e C1 em sequências OSC ↗](https://github.com/vyncint/termlens/pull/1036) · [O que os logs de testes podem revelar ↗](https://github.com/vyncint/termlens/pull/1042) · [Correção de 14 imprecisões na documentação ↗](https://github.com/vyncint/termlens/pull/1048) · [Guia rápido e testes de integração ↗](https://github.com/vyncint/termlens/pull/1051)
+- **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)** (Python · Red Teaming de IA) — [Refatoração do ShieldGemmaScorer para float-scale com HarmCategory (#5580) ↗](https://github.com/microsoft/PyRIT/pull/5580)
+- **[vyncint/termlens](https://github.com/vyncint/termlens)** (Rust · Testes de terminal em PTY) — [Dimensões do terminal (#178) ↗](https://github.com/vyncint/termlens/pull/178) · [Escape de controles OSC (#1036) ↗](https://github.com/vyncint/termlens/pull/1036) · [Logs de testes (#1042) ↗](https://github.com/vyncint/termlens/pull/1042) · [14 correções na doc (#1048) ↗](https://github.com/vyncint/termlens/pull/1048) · [Guia rápido e testes (#1051) ↗](https://github.com/vyncint/termlens/pull/1051)
+- **[vyncint/mossaic](https://github.com/vyncint/mossaic)** (Rust · Arte de gráfico GitHub) — [Primeiro template externo: Owl (#162) ↗](https://github.com/vyncint/mossaic/pull/162)
 
 <p align="center">
   <img width="100%" src="./assets/contributions-pt.svg" alt="Contribuições de NoctuaCoder no GitHub"/>
