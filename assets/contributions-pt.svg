@@ -389,6 +389,7 @@
   <rect x="896" y="101" width="13" height="13" rx="3" ry="3" fill="#edabaf"><title>2026-12-28: 23</title></rect>
   <rect x="896" y="117" width="13" height="13" rx="3" ry="3" fill="#9d4965"><title>2026-12-29: 11</title></rect>
   <rect x="896" y="133" width="13" height="13" rx="3" ry="3" fill="#70334e"><title>2026-12-30: 3</title></rect>
+  <rect x="896" y="149" width="13" height="13" rx="3" ry="3" fill="#382330"><title>2026-12-31: 0</title></rect>
   <text x="30" y="228" class="handle">NoctuaCoder</text>
   <text x="819" y="228" text-anchor="end" class="label">Menos</text>
   <rect x="827" y="217" width="13" height="13" rx="3" ry="3" fill="#382330"/>
